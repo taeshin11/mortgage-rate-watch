@@ -1,0 +1,73 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "lenders": "Kreditgeber",
+    "states": "Bundesstaaten",
+    "calculator": "Rechner",
+    "loanTypes": "Darlehensarten"
+  },
+  "hero": {
+    "title": "Heutige Hypothekenzinsen",
+    "subtitle": "Vergleichen Sie aktuelle Zinsen von Top-Kreditgebern — täglich aktualisiert",
+    "asOf": "Zinsen zum"
+  },
+  "rates": {
+    "30yr": "30 Jahre Fest",
+    "15yr": "15 Jahre Fest",
+    "arm": "ARM 5/1",
+    "fha": "FHA-Darlehen",
+    "va": "VA-Darlehen",
+    "weekChange": "vs. letzte Woche",
+    "apr": "Effektiver Jahreszins",
+    "points": "Punkte"
+  },
+  "chart": {
+    "title": "90-Tage Zinstrend",
+    "label30": "30 Jahre Fest",
+    "label15": "15 Jahre Fest",
+    "labelArm": "ARM 5/1",
+    "loading": "Diagrammdaten werden geladen..."
+  },
+  "lenders": {
+    "title": "Kreditgeber Vergleichen",
+    "subtitle": "Die besten heutigen Zinsen von Top-Hypothekenkreditgebern",
+    "sortBy": "Sortieren nach",
+    "rate": "Zinssatz",
+    "lender": "Kreditgeber",
+    "apply": "Jetzt Bewerben",
+    "viewAll": "Alle Kreditgeber anzeigen"
+  },
+  "calculator": {
+    "title": "Hypothekenrechner",
+    "loanAmount": "Darlehensbetrag",
+    "downPayment": "Anzahlung",
+    "interestRate": "Zinssatz",
+    "loanTerm": "Darlehenslaufzeit",
+    "calculate": "Berechnen",
+    "monthlyPayment": "Monatliche Rate",
+    "totalInterest": "Gesamtzinsen",
+    "totalCost": "Gesamtkosten",
+    "years30": "30 Jahre",
+    "years15": "15 Jahre",
+    "years10": "10 Jahre"
+  },
+  "footer": {
+    "visitorToday": "Besucher heute",
+    "visitorTotal": "Besucher gesamt",
+    "disclaimer": "Die angezeigten Zinssätze dienen nur zu Informationszwecken. Wenden Sie sich direkt an Kreditgeber für aktuelle Angebote.",
+    "lastUpdated": "Zuletzt aktualisiert",
+    "copyright": "© 2025 MortgageRateWatch. Alle Rechte vorbehalten."
+  },
+  "states": {
+    "title": "Hypothekenzinsen nach Bundesstaat",
+    "subtitle": "Finden Sie aktuelle Zinsen in Ihrem Bundesstaat",
+    "viewRates": "Zinsen anzeigen"
+  },
+  "meta": {
+    "homeTitle": "Heutige Hypothekenzinsen — 30yr, 15yr, ARM & FHA Vergleich | MortgageRateWatch",
+    "homeDesc": "Vergleichen Sie heutige Hypothekenzinsen von Top-Kreditgebern. Täglich aktualisierte Zinssätze.",
+    "lendersTitle": "Hypothekenkreditgeber Vergleichen | MortgageRateWatch",
+    "calculatorTitle": "Hypothekenrechner | MortgageRateWatch",
+    "statesTitle": "Hypothekenzinsen nach Bundesstaat | MortgageRateWatch"
+  }
+}

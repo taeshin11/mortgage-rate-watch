@@ -1,0 +1,8 @@
+[
+  {"slug":"30-year-fixed","name":"30-Year Fixed","key":"rate30yr","description":"Most popular mortgage with stable payments over 30 years"},
+  {"slug":"15-year-fixed","name":"15-Year Fixed","key":"rate15yr","description":"Pay off your home in half the time with lower interest"},
+  {"slug":"arm","name":"5/1 ARM","key":"rateArm","description":"Adjustable rate mortgage with 5-year fixed period"},
+  {"slug":"fha","name":"FHA Loan","key":"rateFha","description":"Government-backed loan with lower down payment requirements"},
+  {"slug":"va","name":"VA Loan","key":"rateVa","description":"Exclusive benefit for veterans with no down payment required"},
+  {"slug":"usda","name":"USDA Loan","key":"rateUsda","description":"Rural development loan with zero down payment"}
+]

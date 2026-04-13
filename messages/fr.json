@@ -1,0 +1,73 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "lenders": "Prêteurs",
+    "states": "États",
+    "calculator": "Calculatrice",
+    "loanTypes": "Types de Prêt"
+  },
+  "hero": {
+    "title": "Taux Hypothécaires du Jour",
+    "subtitle": "Comparez les taux actuels des meilleurs prêteurs — mis à jour quotidiennement",
+    "asOf": "Taux au"
+  },
+  "rates": {
+    "30yr": "Fixe 30 Ans",
+    "15yr": "Fixe 15 Ans",
+    "arm": "ARM 5/1",
+    "fha": "Prêt FHA",
+    "va": "Prêt VA",
+    "weekChange": "vs. semaine dernière",
+    "apr": "TAEG",
+    "points": "Points"
+  },
+  "chart": {
+    "title": "Tendance des Taux 90 Jours",
+    "label30": "Fixe 30 Ans",
+    "label15": "Fixe 15 Ans",
+    "labelArm": "ARM 5/1",
+    "loading": "Chargement des données du graphique..."
+  },
+  "lenders": {
+    "title": "Comparer les Prêteurs",
+    "subtitle": "Les meilleurs taux du jour des principaux prêteurs hypothécaires",
+    "sortBy": "Trier par",
+    "rate": "Taux",
+    "lender": "Prêteur",
+    "apply": "Postuler",
+    "viewAll": "Voir Tous les Prêteurs"
+  },
+  "calculator": {
+    "title": "Calculatrice Hypothécaire",
+    "loanAmount": "Montant du Prêt",
+    "downPayment": "Acompte",
+    "interestRate": "Taux d'Intérêt",
+    "loanTerm": "Durée du Prêt",
+    "calculate": "Calculer",
+    "monthlyPayment": "Paiement Mensuel",
+    "totalInterest": "Intérêts Totaux",
+    "totalCost": "Coût Total",
+    "years30": "30 Ans",
+    "years15": "15 Ans",
+    "years10": "10 Ans"
+  },
+  "footer": {
+    "visitorToday": "Visiteurs aujourd'hui",
+    "visitorTotal": "Visiteurs totaux",
+    "disclaimer": "Les taux affichés sont fournis à titre informatif uniquement. Contactez directement les prêteurs pour des devis personnalisés.",
+    "lastUpdated": "Dernière mise à jour",
+    "copyright": "© 2025 MortgageRateWatch. Tous droits réservés."
+  },
+  "states": {
+    "title": "Taux Hypothécaires par État",
+    "subtitle": "Trouvez les taux actuels dans votre état",
+    "viewRates": "Voir les Taux"
+  },
+  "meta": {
+    "homeTitle": "Taux Hypothécaires du Jour — Comparer 30yr, 15yr, ARM et FHA | MortgageRateWatch",
+    "homeDesc": "Comparez les taux hypothécaires du jour des meilleurs prêteurs. Taux mis à jour quotidiennement.",
+    "lendersTitle": "Comparer les Prêteurs Hypothécaires | MortgageRateWatch",
+    "calculatorTitle": "Calculatrice Hypothécaire | MortgageRateWatch",
+    "statesTitle": "Taux Hypothécaires par État | MortgageRateWatch"
+  }
+}

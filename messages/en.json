@@ -1,0 +1,73 @@
+{
+  "nav": {
+    "home": "Home",
+    "lenders": "Lenders",
+    "states": "States",
+    "calculator": "Calculator",
+    "loanTypes": "Loan Types"
+  },
+  "hero": {
+    "title": "Today's Mortgage Rates",
+    "subtitle": "Compare current rates from top lenders — updated daily",
+    "asOf": "Rates as of"
+  },
+  "rates": {
+    "30yr": "30-Year Fixed",
+    "15yr": "15-Year Fixed",
+    "arm": "5/1 ARM",
+    "fha": "FHA Loan",
+    "va": "VA Loan",
+    "weekChange": "vs last week",
+    "apr": "APR",
+    "points": "Points"
+  },
+  "chart": {
+    "title": "90-Day Rate Trend",
+    "label30": "30-Year Fixed",
+    "label15": "15-Year Fixed",
+    "labelArm": "5/1 ARM",
+    "loading": "Loading chart data..."
+  },
+  "lenders": {
+    "title": "Compare Lenders",
+    "subtitle": "Today's best rates from top mortgage lenders",
+    "sortBy": "Sort by",
+    "rate": "Rate",
+    "lender": "Lender",
+    "apply": "Apply Now",
+    "viewAll": "View All Lenders"
+  },
+  "calculator": {
+    "title": "Mortgage Calculator",
+    "loanAmount": "Loan Amount",
+    "downPayment": "Down Payment",
+    "interestRate": "Interest Rate",
+    "loanTerm": "Loan Term",
+    "calculate": "Calculate",
+    "monthlyPayment": "Monthly Payment",
+    "totalInterest": "Total Interest",
+    "totalCost": "Total Cost",
+    "years30": "30 Years",
+    "years15": "15 Years",
+    "years10": "10 Years"
+  },
+  "footer": {
+    "visitorToday": "Visitors today",
+    "visitorTotal": "Total visitors",
+    "disclaimer": "Rates shown are for informational purposes only and may not reflect actual offers. Contact lenders directly for current rates.",
+    "lastUpdated": "Last updated",
+    "copyright": "© 2025 MortgageRateWatch. All rights reserved."
+  },
+  "states": {
+    "title": "Mortgage Rates by State",
+    "subtitle": "Find current rates in your state",
+    "viewRates": "View Rates"
+  },
+  "meta": {
+    "homeTitle": "Today's Mortgage Rates — Compare 30yr, 15yr, ARM & FHA | MortgageRateWatch",
+    "homeDesc": "Compare today's mortgage rates from top lenders. Current 30-year fixed, 15-year fixed, ARM, FHA and VA rates updated daily. Free mortgage calculator included.",
+    "lendersTitle": "Compare Mortgage Lenders | MortgageRateWatch",
+    "calculatorTitle": "Mortgage Calculator — Monthly Payment & Amortization | MortgageRateWatch",
+    "statesTitle": "Mortgage Rates by State | MortgageRateWatch"
+  }
+}
