@@ -7,4 +7,4 @@
 [2026-04-13T01:00:00Z] M3 COMPLETE Homepage UI — rate cards, 90-day chart, lender table, 8 locales, visitor counter, Adsterra placeholders
 [2026-04-13T01:30:00Z] M4 COMPLETE SEO pages — lenders, states, loan-types with generateMetadata, hreflang, JSON-LD, sitemap
 [2026-04-13T02:00:00Z] M5 COMPLETE Calculator (amortization + CSV download), Compare tool (side-by-side), FAQ sections
-[2026-04-13T02:30:00Z] M6 IN_PROGRESS Build verification + Vercel deploy
+[2026-04-13T02:30:00Z] M6 COMPLETE Build succeeded (0 TS errors), Vercel deployed at https://mortgage-rate-watch.vercel.app
