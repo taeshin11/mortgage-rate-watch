@@ -1,0 +1,73 @@
+{
+  "nav": {
+    "home": "홈",
+    "lenders": "대출기관",
+    "states": "주별 금리",
+    "calculator": "계산기",
+    "loanTypes": "대출 유형"
+  },
+  "hero": {
+    "title": "오늘의 모기지 금리",
+    "subtitle": "상위 대출기관의 현재 금리 비교 — 매일 업데이트",
+    "asOf": "기준 금리"
+  },
+  "rates": {
+    "30yr": "30년 고정",
+    "15yr": "15년 고정",
+    "arm": "5/1 ARM",
+    "fha": "FHA 대출",
+    "va": "VA 대출",
+    "weekChange": "전주 대비",
+    "apr": "연이율",
+    "points": "포인트"
+  },
+  "chart": {
+    "title": "90일 금리 추이",
+    "label30": "30년 고정",
+    "label15": "15년 고정",
+    "labelArm": "5/1 ARM",
+    "loading": "차트 데이터 로딩 중..."
+  },
+  "lenders": {
+    "title": "대출기관 비교",
+    "subtitle": "상위 모기지 대출기관의 오늘 최저 금리",
+    "sortBy": "정렬 기준",
+    "rate": "금리",
+    "lender": "대출기관",
+    "apply": "지금 신청",
+    "viewAll": "모든 대출기관 보기"
+  },
+  "calculator": {
+    "title": "모기지 계산기",
+    "loanAmount": "대출 금액",
+    "downPayment": "계약금",
+    "interestRate": "이자율",
+    "loanTerm": "대출 기간",
+    "calculate": "계산하기",
+    "monthlyPayment": "월 납입금",
+    "totalInterest": "총 이자",
+    "totalCost": "총 비용",
+    "years30": "30년",
+    "years15": "15년",
+    "years10": "10년"
+  },
+  "footer": {
+    "visitorToday": "오늘 방문자",
+    "visitorTotal": "총 방문자",
+    "disclaimer": "표시된 금리는 정보 제공 목적으로만 사용되며 실제 제안을 반영하지 않을 수 있습니다. 현재 금리는 대출기관에 직접 문의하십시오.",
+    "lastUpdated": "마지막 업데이트",
+    "copyright": "© 2025 MortgageRateWatch. 모든 권리 보유."
+  },
+  "states": {
+    "title": "주별 모기지 금리",
+    "subtitle": "귀하의 주에서 현재 금리 찾기",
+    "viewRates": "금리 보기"
+  },
+  "meta": {
+    "homeTitle": "오늘의 모기지 금리 — 30년, 15년, ARM & FHA 비교 | MortgageRateWatch",
+    "homeDesc": "상위 대출기관의 오늘 모기지 금리 비교. 30년 고정, 15년 고정, ARM, FHA 및 VA 금리 매일 업데이트.",
+    "lendersTitle": "모기지 대출기관 비교 | MortgageRateWatch",
+    "calculatorTitle": "모기지 계산기 — 월 납입금 & 상환 계획 | MortgageRateWatch",
+    "statesTitle": "주별 모기지 금리 | MortgageRateWatch"
+  }
+}

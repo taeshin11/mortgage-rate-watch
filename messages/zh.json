@@ -1,0 +1,73 @@
+{
+  "nav": {
+    "home": "首页",
+    "lenders": "贷款机构",
+    "states": "各州利率",
+    "calculator": "计算器",
+    "loanTypes": "贷款类型"
+  },
+  "hero": {
+    "title": "今日房贷利率",
+    "subtitle": "比较顶级贷款机构的当前利率 — 每日更新",
+    "asOf": "利率截至"
+  },
+  "rates": {
+    "30yr": "30年固定",
+    "15yr": "15年固定",
+    "arm": "5/1 ARM",
+    "fha": "FHA贷款",
+    "va": "VA贷款",
+    "weekChange": "较上周",
+    "apr": "年利率",
+    "points": "积分"
+  },
+  "chart": {
+    "title": "90天利率走势",
+    "label30": "30年固定",
+    "label15": "15年固定",
+    "labelArm": "5/1 ARM",
+    "loading": "加载图表数据中..."
+  },
+  "lenders": {
+    "title": "比较贷款机构",
+    "subtitle": "顶级房贷机构今日最优利率",
+    "sortBy": "排序方式",
+    "rate": "利率",
+    "lender": "贷款机构",
+    "apply": "立即申请",
+    "viewAll": "查看所有贷款机构"
+  },
+  "calculator": {
+    "title": "房贷计算器",
+    "loanAmount": "贷款金额",
+    "downPayment": "首付",
+    "interestRate": "利率",
+    "loanTerm": "贷款期限",
+    "calculate": "计算",
+    "monthlyPayment": "月供",
+    "totalInterest": "总利息",
+    "totalCost": "总费用",
+    "years30": "30年",
+    "years15": "15年",
+    "years10": "10年"
+  },
+  "footer": {
+    "visitorToday": "今日访客",
+    "visitorTotal": "总访客数",
+    "disclaimer": "所显示的利率仅供参考，可能不反映实际报价。请直接联系贷款机构获取当前利率。",
+    "lastUpdated": "最后更新",
+    "copyright": "© 2025 MortgageRateWatch. 保留所有权利。"
+  },
+  "states": {
+    "title": "各州房贷利率",
+    "subtitle": "查找您所在州的当前利率",
+    "viewRates": "查看利率"
+  },
+  "meta": {
+    "homeTitle": "今日房贷利率 — 比较30年、15年、ARM和FHA | MortgageRateWatch",
+    "homeDesc": "比较顶级贷款机构的今日房贷利率。每日更新30年固定、15年固定、ARM、FHA和VA利率。",
+    "lendersTitle": "比较房贷机构 | MortgageRateWatch",
+    "calculatorTitle": "房贷计算器 — 月供和还款计划 | MortgageRateWatch",
+    "statesTitle": "各州房贷利率 | MortgageRateWatch"
+  }
+}

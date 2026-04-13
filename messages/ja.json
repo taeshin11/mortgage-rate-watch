@@ -1,0 +1,73 @@
+{
+  "nav": {
+    "home": "ホーム",
+    "lenders": "貸し手",
+    "states": "州別金利",
+    "calculator": "計算機",
+    "loanTypes": "ローンの種類"
+  },
+  "hero": {
+    "title": "本日の住宅ローン金利",
+    "subtitle": "大手貸し手の現在の金利を比較 — 毎日更新",
+    "asOf": "金利基準日"
+  },
+  "rates": {
+    "30yr": "30年固定",
+    "15yr": "15年固定",
+    "arm": "5/1 ARM",
+    "fha": "FHAローン",
+    "va": "VAローン",
+    "weekChange": "先週比",
+    "apr": "年利率",
+    "points": "ポイント"
+  },
+  "chart": {
+    "title": "90日間の金利推移",
+    "label30": "30年固定",
+    "label15": "15年固定",
+    "labelArm": "5/1 ARM",
+    "loading": "チャートデータを読み込んでいます..."
+  },
+  "lenders": {
+    "title": "貸し手を比較",
+    "subtitle": "大手住宅ローン貸し手の本日の最良金利",
+    "sortBy": "並び替え",
+    "rate": "金利",
+    "lender": "貸し手",
+    "apply": "今すぐ申し込む",
+    "viewAll": "すべての貸し手を見る"
+  },
+  "calculator": {
+    "title": "住宅ローン計算機",
+    "loanAmount": "ローン金額",
+    "downPayment": "頭金",
+    "interestRate": "金利",
+    "loanTerm": "ローン期間",
+    "calculate": "計算する",
+    "monthlyPayment": "月額返済",
+    "totalInterest": "総利息",
+    "totalCost": "総費用",
+    "years30": "30年",
+    "years15": "15年",
+    "years10": "10年"
+  },
+  "footer": {
+    "visitorToday": "本日の訪問者",
+    "visitorTotal": "総訪問者数",
+    "disclaimer": "表示されている金利は情報提供のみを目的としており、実際のオファーを反映していない場合があります。現在の金利については直接貸し手にお問い合わせください。",
+    "lastUpdated": "最終更新",
+    "copyright": "© 2025 MortgageRateWatch. 全著作権所有。"
+  },
+  "states": {
+    "title": "州別住宅ローン金利",
+    "subtitle": "あなたの州の現在の金利を見つける",
+    "viewRates": "金利を見る"
+  },
+  "meta": {
+    "homeTitle": "本日の住宅ローン金利 — 30年・15年・ARM・FHA比較 | MortgageRateWatch",
+    "homeDesc": "大手貸し手の本日の住宅ローン金利を比較。30年固定、15年固定、ARM、FHA、VA金利を毎日更新。",
+    "lendersTitle": "住宅ローン貸し手の比較 | MortgageRateWatch",
+    "calculatorTitle": "住宅ローン計算機 — 月額返済・償却 | MortgageRateWatch",
+    "statesTitle": "州別住宅ローン金利 | MortgageRateWatch"
+  }
+}

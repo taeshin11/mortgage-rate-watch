@@ -1,0 +1,73 @@
+{
+  "nav": {
+    "home": "Início",
+    "lenders": "Credores",
+    "states": "Estados",
+    "calculator": "Calculadora",
+    "loanTypes": "Tipos de Empréstimo"
+  },
+  "hero": {
+    "title": "Taxas de Hipoteca de Hoje",
+    "subtitle": "Compare as taxas atuais dos principais credores — atualizado diariamente",
+    "asOf": "Taxas em"
+  },
+  "rates": {
+    "30yr": "Fixo 30 Anos",
+    "15yr": "Fixo 15 Anos",
+    "arm": "ARM 5/1",
+    "fha": "Empréstimo FHA",
+    "va": "Empréstimo VA",
+    "weekChange": "vs. semana passada",
+    "apr": "CET",
+    "points": "Pontos"
+  },
+  "chart": {
+    "title": "Tendência de Taxas 90 Dias",
+    "label30": "Fixo 30 Anos",
+    "label15": "Fixo 15 Anos",
+    "labelArm": "ARM 5/1",
+    "loading": "Carregando dados do gráfico..."
+  },
+  "lenders": {
+    "title": "Comparar Credores",
+    "subtitle": "As melhores taxas de hoje dos principais credores hipotecários",
+    "sortBy": "Ordenar por",
+    "rate": "Taxa",
+    "lender": "Credor",
+    "apply": "Solicitar Agora",
+    "viewAll": "Ver Todos os Credores"
+  },
+  "calculator": {
+    "title": "Calculadora de Hipoteca",
+    "loanAmount": "Valor do Empréstimo",
+    "downPayment": "Entrada",
+    "interestRate": "Taxa de Juros",
+    "loanTerm": "Prazo do Empréstimo",
+    "calculate": "Calcular",
+    "monthlyPayment": "Pagamento Mensal",
+    "totalInterest": "Juros Totais",
+    "totalCost": "Custo Total",
+    "years30": "30 Anos",
+    "years15": "15 Anos",
+    "years10": "10 Anos"
+  },
+  "footer": {
+    "visitorToday": "Visitantes hoje",
+    "visitorTotal": "Total de visitantes",
+    "disclaimer": "As taxas exibidas são apenas para fins informativos e podem não refletir ofertas reais. Contate os credores diretamente para taxas atuais.",
+    "lastUpdated": "Última atualização",
+    "copyright": "© 2025 MortgageRateWatch. Todos os direitos reservados."
+  },
+  "states": {
+    "title": "Taxas de Hipoteca por Estado",
+    "subtitle": "Encontre as taxas atuais no seu estado",
+    "viewRates": "Ver Taxas"
+  },
+  "meta": {
+    "homeTitle": "Taxas de Hipoteca de Hoje — Comparar 30yr, 15yr, ARM e FHA | MortgageRateWatch",
+    "homeDesc": "Compare as taxas de hipoteca de hoje dos principais credores. Taxas atualizadas diariamente.",
+    "lendersTitle": "Comparar Credores Hipotecários | MortgageRateWatch",
+    "calculatorTitle": "Calculadora de Hipoteca | MortgageRateWatch",
+    "statesTitle": "Taxas de Hipoteca por Estado | MortgageRateWatch"
+  }
+}
