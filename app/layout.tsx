@@ -8,6 +8,9 @@ const geist = Geist({
 });
 
 export const metadata: Metadata = {
+  verification: {
+    google: "WddgcbVJsL2BGHNAje5m6DK56IcR0Mw5UOqozI2Xtrc",
+  },
   title: "MortgageRateWatch — Today's Mortgage Rates",
   description: "Compare today's mortgage rates from top lenders. Current 30-year, 15-year, ARM, FHA and VA rates updated daily.",
 };

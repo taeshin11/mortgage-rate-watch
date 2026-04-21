@@ -1,8 +1,7 @@
-import { MetadataRoute } from 'next';
-const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://mortgage-rate-watch.vercel.app';
+import type { MetadataRoute } from 'next';
 export default function robots(): MetadataRoute.Robots {
   return {
-    rules: { userAgent: '*', allow: '/' },
-    sitemap: `${BASE_URL}/sitemap.xml`,
+    rules: [{ userAgent: '*', allow: '/' }],
+    sitemap: 'https://mortgage-rate-watch.vercel.app/sitemap.xml',
   };
 }
