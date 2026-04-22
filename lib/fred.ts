@@ -27,19 +27,21 @@ export async function fetchFredSeries(seriesId: string, limit = 90): Promise<Fre
 }
 
 function generateFallbackData(seriesId: string, limit: number): FredObservation[] {
+  // Apr 2026: Fed funds rate 3.875%, mortgage rates near 52-week lows due to tariff demand concerns
   const baseRates: Record<string, number> = {
-    MORTGAGE30US: 6.875,
-    MORTGAGE15US: 6.25,
-    MORTGAGE5US: 6.125,
+    MORTGAGE30US: 6.65,
+    MORTGAGE15US: 5.95,
+    MORTGAGE5US: 6.05,
   };
-  const base = baseRates[seriesId] || 6.5;
+  const base = baseRates[seriesId] || 6.35;
   const data: FredObservation[] = [];
   const now = new Date();
   for (let i = limit - 1; i >= 0; i--) {
     const d = new Date(now);
     d.setDate(d.getDate() - i * 7);
-    const noise = (Math.random() - 0.5) * 0.3;
-    const trend = i > limit / 2 ? 0.5 : 0;
+    const noise = (Math.random() - 0.5) * 0.2;
+    // Downward trend over last 90 days (rates fell from ~7.1% to 6.65%)
+    const trend = i > limit / 2 ? 0.45 : 0;
     data.push({
       date: d.toISOString().split('T')[0],
       value: (base + noise + trend).toFixed(2),

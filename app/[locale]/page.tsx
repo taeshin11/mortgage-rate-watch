@@ -35,7 +35,7 @@ export async function generateMetadata({
 
 function FAQSection() {
   const faqs = [
-    { q: 'What is a good mortgage rate today?', a: 'A good mortgage rate today depends on loan type and credit score. The average 30-year fixed rate is around 6.75-7.00%. Borrowers with excellent credit (760+) typically qualify for lower rates.' },
+    { q: 'What is a good mortgage rate today?', a: 'A good mortgage rate today depends on loan type and credit score. The average 30-year fixed rate is around 6.50-6.75% as of April 2026, down from 7%+ peaks as the Fed cut rates to 3.875%. Borrowers with excellent credit (760+) typically qualify for rates below the national average.' },
     { q: 'How do I get the lowest mortgage rate?', a: 'To get the lowest rate: improve your credit score above 760, make a 20%+ down payment, compare multiple lenders, consider buying points, and choose a shorter loan term.' },
     { q: 'What is the difference between APR and interest rate?', a: 'The interest rate is the cost of borrowing the principal. APR (Annual Percentage Rate) includes the interest rate plus other fees, giving a more complete picture of the loan cost.' },
     { q: 'How often do mortgage rates change?', a: 'Mortgage rates can change daily or even multiple times per day in response to economic data and Federal Reserve policy decisions.' },
